@@ -10,7 +10,7 @@ ARG VERSION_OPENBAO=2.6.2
 # renovate: datasource=github-tags depName=grafana/loki
 ARG VERSION_LOKI=3.7.6
 # renovate: datasource=github-releases depName=restic/restic
-ARG VERSION_RESTIC=0.19.1
+ARG VERSION_RESTIC=0.20.0
 
 # Update the system and install required packages
 RUN apt-get update -y && \
